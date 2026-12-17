@@ -21,3 +21,8 @@ ZIPファイル内のlocalisation フォルダと misc フォルダをコピー�
 miscフォルダ内のarx_default.ttfも削除します（似たようなファイルがあるので注意）
 
 windows11で検証してます
+
+
+キー操作一覧が載ってる4gamerのサイト
+
+https://www.4gamer.net/patch/demo/data/arx.html
