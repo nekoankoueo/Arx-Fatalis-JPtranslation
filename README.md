@@ -26,3 +26,11 @@ windows11で検証してます
 キー操作一覧が載ってる4gamerのサイト
 
 https://www.4gamer.net/patch/demo/data/arx.html
+
+＊＊＊追記＊＊＊
+
+髭匠氏の日本語化を見て私も挿絵に字幕追加してみました
+
+arx-fatalis-japanese-v1.3を実行後arx-cine-subtitle-patchを当てます
+
+PowerShellでスクリプト実行する必要があります
