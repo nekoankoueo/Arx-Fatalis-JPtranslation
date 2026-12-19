@@ -29,7 +29,7 @@ https://www.4gamer.net/patch/demo/data/arx.html
 
 ＊＊＊追記＊＊＊
 
-髭匠氏の日本語化を見て私も挿絵に字幕追加してみました
+髭匠氏の日本語化を参考に私も挿絵に字幕追加してみました
 
 arx-fatalis-japanese-v1.3を実行後arx-cine-subtitle-patchを当てます
 
